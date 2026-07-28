@@ -55,7 +55,3 @@ The report lands in `build/reports/vacuum/report.txt`.
   exact bytes.
 - `inputSpecs` matching nothing fails the build rather than skipping.
 - `./gradlew build` runs the tests; `-Pvacuum.allowNetwork=false` skips the network ones.
-
-## License
-
-MIT.
