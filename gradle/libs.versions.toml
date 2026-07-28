@@ -1,0 +1,15 @@
+[versions]
+kotlin = "2.2.21"
+pluginPublish = "2.1.1"
+junit = "5.11.4"
+
+# Default pinned version of the wrapped vacuum CLI.
+vacuumCli = "0.30.0"
+
+[libraries]
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+plugin-publish = { id = "com.gradle.plugin-publish", version.ref = "pluginPublish" }
